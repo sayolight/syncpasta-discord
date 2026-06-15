@@ -1,6 +1,8 @@
 import { dirname, importx } from "@discordx/importer";
 import { IntentsBitField, type Interaction, type Message } from "discord.js";
 import { Client } from "discordx";
+import dotenv from "dotenv";
+dotenv.config();
 
 export const bot = new Client({
   // To use only guild command
